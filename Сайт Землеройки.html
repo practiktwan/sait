@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Русско-японская война 1904–1905 — ссылки и материалы</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: #111111;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --black: #000000;
+            --white: #ffffff;
+            --gray-100: #f5f5f5;
+            --gray-200: #e5e5e5;
+            --gray-300: #cccccc;
+            --gray-700: #3a3a3a;
+            --gray-900: #1a1a1a;
+            --border-light: #e0e0e0;
+        }
+
+        .site-header {
+            background: var(--white);
+            border-bottom: 1px solid var(--black);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(0px);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+        }
+
+        .nav-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 1rem;
+        }
+
+        .logo-area h1 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            letter-spacing: -0.3px;
+            color: var(--black);
+        }
+
+        .logo-area p {
+            font-size: 0.8rem;
+            color: var(--gray-700);
+            font-weight: 400;
+        }
+
+        .nav-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.25rem;
+        }
+
+        .nav-link {
+            padding: 0.5rem 1rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--gray-700);
+            text-decoration: none;
+            transition: all 0.2s;
+            border-radius: 40px;
+            background: transparent;
+        }
+
+        .nav-link:hover {
+            background: var(--gray-100);
+            color: var(--black);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 2rem 4rem;
+        }
+
+        .section {
+            scroll-margin-top: 90px;
+            margin-bottom: 3.5rem;
+            border-bottom: 1px solid var(--border-light);
+            padding-bottom: 2.5rem;
+        }
+
+        .section:last-child {
+            border-bottom: none;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.02em;
+            border-left: 5px solid var(--black);
+            padding-left: 1rem;
+        }
+
+        .grid-2cols {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .info-card {
+            background: var(--gray-100);
+            padding: 1.5rem;
+            border-radius: 20px;
+            border: 1px solid var(--gray-200);
+            transition: all 0.2s;
+        }
+
+        .info-card h3 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid var(--black);
+            display: inline-block;
+        }
+
+        .battle-list, .participants-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-top: 1rem;
+        }
+
+        .battle-item, .person-item {
+            background: white;
+            padding: 0.3rem 0.9rem;
+            border-radius: 40px;
+            border: 1px solid var(--gray-300);
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .stats-badge {
+            background: var(--black);
+            color: white;
+            padding: 0.2rem 0.8rem;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.75rem;
+            display: inline-block;
+        }
+
+        .quote-block {
+            background: var(--gray-100);
+            border-left: 4px solid var(--black);
+            padding: 1.2rem 1.5rem;
+            margin: 1rem 0;
+            font-weight: 500;
+        }
+
+        .results-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--white);
+            margin: 1rem 0;
+        }
+
+        .results-table th, .results-table td {
+            border: 1px solid var(--gray-300);
+            padding: 0.9rem;
+            vertical-align: top;
+            text-align: left;
+        }
+
+        .results-table th {
+            background: var(--gray-100);
+            font-weight: 700;
+        }
+
+        .test-area {
+            background: var(--gray-100);
+            border-radius: 28px;
+            padding: 2rem;
+            margin-top: 1rem;
+            border: 1px solid var(--gray-200);
+        }
+
+        .question-card {
+            background: white;
+            border-radius: 20px;
+            padding: 1.5rem;
+            margin-bottom: 1.8rem;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+            border: 1px solid var(--gray-200);
+        }
+
+        .question-text {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--black);
+        }
+
+        .options-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.7rem;
+        }
+
+        .option {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            cursor: pointer;
+            padding: 0.5rem;
+            border-radius: 12px;
+            transition: background 0.1s;
+        }
+
+        .option:hover {
+            background: var(--gray-100);
+        }
+
+        .option input {
+            accent-color: var(--black);
+            width: 18px;
+            height: 18px;
+            margin: 0;
+            cursor: pointer;
+        }
+
+        .option label {
+            font-weight: 500;
+            cursor: pointer;
+            font-size: 0.95rem;
+            color: #1f1f1f;
+        }
+
+        .test-actions {
+            display: flex;
+            gap: 1rem;
+            margin: 1rem 0 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .test-btn {
+            background: var(--black);
+            color: white;
+            border: none;
+            padding: 0.7rem 1.6rem;
+            border-radius: 40px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.2s;
+            font-size: 0.9rem;
+        }
+
+        .test-btn.reset-btn {
+            background: var(--gray-700);
+        }
+
+        .test-btn:hover {
+            opacity: 0.85;
+            transform: translateY(-1px);
+        }
+
+        .result-area {
+            background: white;
+            border-radius: 20px;
+            padding: 1.2rem;
+            margin-top: 1rem;
+            border-left: 5px solid var(--black);
+            font-weight: 500;
+        }
+
+        .result-area h4 {
+            margin-bottom: 0.5rem;
+        }
+
+        .footnote {
+            font-size: 0.8rem;
+            color: var(--gray-700);
+            margin-top: 2rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--gray-200);
+        }
+
+        /* Стили для блока внешних ссылок (дополнительные материалы) */
+        .external-links-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        .ext-link-card {
+            flex: 1;
+            min-width: 240px;
+            background: white;
+            border-radius: 24px;
+            border: 1px solid var(--gray-200);
+            transition: transform 0.2s, box-shadow 0.2s;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem 1.5rem;
+        }
+        .ext-link-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.05);
+            border-color: var(--gray-300);
+            background: var(--gray-100);
+        }
+        .ext-icon {
+            font-size: 2rem;
+        }
+        .ext-text {
+            font-weight: 600;
+            font-size: 1rem;
+        }
+        .ext-desc {
+            font-size: 0.8rem;
+            color: var(--gray-700);
+            margin-top: 0.2rem;
+        }
+        .badge-new {
+            background: #000;
+            color: white;
+            border-radius: 40px;
+            padding: 0.2rem 0.7rem;
+            font-size: 0.7rem;
+            font-weight: 600;
+            margin-left: 0.6rem;
+            letter-spacing: -0.2px;
+        }
+
+        @media (max-width: 780px) {
+            .grid-2cols {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+            .nav-container {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .container {
+                padding: 1.5rem;
+            }
+            .section-title {
+                font-size: 1.6rem;
+            }
+            .external-links-grid {
+                flex-direction: column;
+            }
+        }
+
+        footer {
+            background: var(--gray-100);
+            border-top: 1px solid var(--gray-200);
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.8rem;
+            color: var(--gray-700);
+        }
+        .ext-link-card {
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="nav-container">
+        <div class="logo-area">
+            <h1>⚓ 1904–1905 · Русско-японская война</h1>
+            <p>Кузнецова Виктория | ИОФ-2531</p>
+        </div>
+        <div class="nav-tabs">
+            <a href="#prichiny" class="nav-link">📌 Причины</a>
+            <a href="#srazheniya" class="nav-link">⚔️ Сражения</a>
+            <a href="#uchastniki" class="nav-link">👥 Участники</a>
+            <a href="#tsushima" class="nav-link">🌊 Цусима</a>
+            <a href="#itogi" class="nav-link">📜 Итоги</a>
+            <a href="#znachenie" class="nav-link">🏛️ Значение</a>
+            <a href="#extra" class="nav-link">🔗 Материалы</a>
+            <a href="#test" class="nav-link">📝 Тест</a>
+        </div>
+    </div>
+</header>
+
+<main class="container">
+    <section id="prichiny" class="section">
+        <h2 class="section-title">Причины войны</h2>
+        <div class="grid-2cols">
+            <div class="info-card">
+                <h3>🇷🇺 Российская империя</h3>
+                <ul style="margin-top: 0.8rem; list-style-type: none; padding-left: 0;">
+                    <li style="margin-bottom: 0.6rem;">• <strong>Экспансия на ДВ:</strong> закрепиться в Маньчжурии, влияние в Корее после боксёрского восстания.</li>
+                    <li style="margin-bottom: 0.6rem;">• <strong>Экономические интересы:</strong> КВЖД, защита инвестиций и ресурсы.</li>
+                    <li style="margin-bottom: 0.6rem;">• <strong>Незамерзающий порт:</strong> Порт-Артур — база флота (Владивосток замерзает).</li>
+                    <li style="margin-bottom: 0.6rem;">• <strong>«Маленькая победоносная война»:</strong> отвлечь от внутренних кризисов и революции.</li>
+                </ul>
+            </div>
+            <div class="info-card">
+                <h3>🇯🇵 Японская империя</h3>
+                <ul style="margin-top: 0.8rem; list-style-type: none; padding-left: 0;">
+                    <li style="margin-bottom: 0.6rem;">• <strong>Геополитическое доминирование:</strong> контроль над Кореей и Маньчжурией.</li>
+                    <li style="margin-bottom: 0.6rem;">• <strong>Тройственная интервенция (1895):</strong> недовольство, что Россия заняла Ляодун.</li>
+                    <li style="margin-bottom: 0.6rem;">• <strong>Англо-японский союз (1902):</strong> уверенность в поддержке.</li>
+                    <li style="margin-bottom: 0.6rem;">• <strong>Экономические нужды:</strong> рынки сбыта, сырьё, территории.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="srazheniya" class="section">
+        <h2 class="section-title">Основные сражения</h2>
+        <div class="info-card" style="background: var(--white);">
+            <div class="battle-list">
+                <span class="battle-item">⚓ Нападение на Порт-Артур (9.02.1904)</span>
+                <span class="battle-item">🚢 Бой у Чемульпо (9.02.1904)</span>
+                <span class="battle-item">🏯 Оборона Порт-Артура (9.02.1904 – 2.01.1905)</span>
+                <span class="battle-item">🌊 Бой на реке Ялу (1.05.1904)</span>
+                <span class="battle-item">⚔️ Сражение под Ляояном (24.08 – 3.09.1904)</span>
+                <span class="battle-item">🏞️ Сражение на реке Шахэ (5–17.10.1904)</span>
+                <span class="battle-item">❄️ Мукденское сражение (19.02 – 10.03.1905)</span>
+                <span class="battle-item">🌊⚓ Цусимское сражение (27–28.05.1905)</span>
+            </div>
+            <div class="quote-block" style="margin-top: 1rem;">
+                Кровопролитные битвы на суше и море — от Порт-Артура до Мукдена — изменили ход дальневосточной истории.
+            </div>
+        </div>
+    </section>
+
+    <section id="uchastniki" class="section">
+        <h2 class="section-title">Главные участники войны</h2>
+        <div class="grid-2cols">
+            <div class="info-card">
+                <h3>Россия</h3>
+                <div class="participants-list">
+                    <span class="person-item">Николай II</span>
+                    <span class="person-item">Зиновий Рожественский</span>
+                    <span class="person-item">Степан Макаров</span>
+                    <span class="person-item">Николай Линевич</span>
+                    <span class="person-item">Алексей Куропаткин</span>
+                </div>
+            </div>
+            <div class="info-card">
+                <h3>Япония</h3>
+                <div class="participants-list">
+                    <span class="person-item">Император Мэйдзи</span>
+                    <span class="person-item">Ноги Марэсукэ</span>
+                    <span class="person-item">Ивао Ояма</span>
+                    <span class="person-item">Хэйхатиро Того</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tsushima" class="section">
+        <h2 class="section-title">Цусимское сражение — трагедия русского флота</h2>
+        <div class="info-card">
+            <p><strong>Дата:</strong> 14–15 мая 1905 г. (27–28 мая по ст. стилю). <strong>Итог:</strong> разгром 2-й Тихоокеанской эскадры (адмирал Рожественский) японским флотом адмирала Того.</p>
+            <p>Русская эскадра прошла 33 тыс. км, но в бою у острова Цусима была почти полностью уничтожена. Из 30+ кораблей во Владивосток прорвались только 3.</p>
+            <ul style="margin: 1rem 0 0 1.2rem;">
+                <li><strong>Потери России:</strong> 23 корабля потоплено или захвачено, более 5000 погибших, свыше 6000 пленных.</li>
+                <li><strong>Потери Японии:</strong> 3 миноносца.</li>
+                <li><strong>Причины поражения:</strong> техническое превосходство японцев, усталость экипажей, перегруженность кораблей, ошибки командования.</li>
+            </ul>
+            <div class="stats-badge" style="margin-top: 1rem;">Одно из тяжелейших поражений в истории русского флота</div>
+        </div>
+    </section>
+
+    <section id="itogi" class="section">
+        <h2 class="section-title">Итоги войны</h2>
+        <div class="grid-2cols">
+            <div class="info-card">
+                <h3>Россия</h3>
+                <ul style="margin-left: 1rem;">
+                    <li>🗺️ <strong>Территориальные потери:</strong> Южный Сахалин (до 50-й параллели), аренда Ляодунского полуострова с Порт-Артуром и Дальним перешли Японии.</li>
+                    <li>💰 <strong>Экономические потери:</strong> передача Южно-Маньчжурской ж/д и права рыбного промысла в Охотском, Беринговом, Японском морях.</li>
+                    <li>📉 <strong>Политический кризис:</strong> поражение подорвало авторитет самодержавия → Первая русская революция 1905–1907 гг.</li>
+                    <li>🤝 <strong>Дипломатия:</strong> благодаря С. Ю. Витте удалось избежать контрибуции (Витте получил титул графа).</li>
+                </ul>
+            </div>
+            <div class="info-card">
+                <h3>Япония</h3>
+                <ul style="margin-left: 1rem;">
+                    <li>🌏 <strong>Геополитическое влияние:</strong> Корея — сфера интересов Японии (впоследствии аннексия).</li>
+                    <li>🏆 <strong>Региональное лидерство:</strong> закрепление в Южной Маньчжурии, вытеснение России.</li>
+                    <li>🌟 <strong>Статус:</strong> первая азиатская страна, победившая европейскую державу в крупной войне.</li>
+                    <li>😤 <strong>Внутреннее недовольство:</strong> общество ожидало контрибуции и всего Сахалина — условия мира вызвали протесты.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="quote-block">Портсмутский мир (1905) зафиксировал новый баланс сил на Дальнем Востоке.</div>
+    </section>
+
+    <section id="znachenie" class="section">
+        <h2 class="section-title">Историческое значение</h2>
+        <div class="info-card">
+            <ul style="margin-bottom: 0.5rem;">
+                <li><strong>Крак иллюзий и Первая революция:</strong> техническая отсталость, коррупция → катализатор Революции 1905–1907. Создание Государственной думы.</li>
+                <li><strong>Смена мирового баланса:</strong> азиатская держава впервые побеждает великую европейскую империю → импульс национально-освободительным движениям.</li>
+                <li><strong>Рождение новой империи:</strong> Япония — мировая держава, доминирует в Корее и Южной Маньчжурии.</li>
+                <li><strong>Переориентация внешней политики России:</strong> сближение с Англией (соглашение 1907) → оформление Антанты.</li>
+                <li><strong>Военные уроки XX века:</strong> массовое применение скорострельной артиллерии, пулемётов, радиосвязи, окопной войны.</li>
+            </ul>
+            <div class="stats-badge">«Репетиция» Первой мировой</div>
+        </div>
+    </section>
+
+    <!-- НОВЫЙ БЛОК С ДОПОЛНИТЕЛЬНЫМИ ССЫЛКАМИ (Онлайн-тест и презентация Google) -->
+    <section id="extra" class="section">
+        <h2 class="section-title">🔗 Дополнительные материалы</h2>
+        <div class="info-card" style="background: white; border: 1px solid var(--border-light);">
+            <p style="margin-bottom: 1rem; font-weight: 500;">Ключевые ресурсы по теме Русско-японской войны 1904–1905 гг.: интерактивный тест и презентация с наглядными фактами.</p>
+            <div class="external-links-grid">
+                <a href="https://onlinetestpad.com/mwsqf2ebryscw" class="ext-link-card" target="_blank" rel="noopener noreferrer">
+                    <div>
+                        <div class="ext-text">Расширенный тест на OnlineTestPad</div>
+                    </div>
+                </a>
+                <a href="https://docs.google.com/presentation/d/e/2PACX-1vRKxDVWM3pNO_Ntdjh-7Yu5eRCM0PGuFcZT1sTESy2wR2hCYD8lCPqCZbcSl26tLIOxMrhPsZVXCB8_/pub?start=false&loop=false&delayms=10000" class="ext-link-card" target="_blank" rel="noopener noreferrer">
+                    <div>
+                        <div class="ext-text">Презентация «Русско-японская война»</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="test" class="section">
+        <h2 class="section-title">📝 Тест по Русско-японской войне</h2>
+        <div class="test-area" id="testContainer">
+            <div id="questionsWrapper"></div>
+            <div class="test-actions">
+                <button id="submitTestBtn" class="test-btn">✅ Завершить тест</button>
+                <button id="resetTestBtn" class="test-btn reset-btn">⟳ Сбросить ответы</button>
+            </div>
+            <div id="testResultArea" class="result-area" style="display: none;"></div>
+        </div>
+        <div class="footnote" style="margin-top: 1rem;">
+            ⚡ Основной тест (5 вопросов) — проверьте себя сразу. Для углублённой диагностики используйте онлайн-тест по ссылке выше.
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">📚 Источники</h2>
+        <div class="info-card">
+            <p>Гурко В. И. Русско-японская война 1904–1905 гг. : Работы военно-исторической комиссии по описанию русско-японской войны : в 9 т. / под ред. В. И. Гурко. – Санкт-Петербург : Тип. А. С. Суворина, 1910–1917.</p>
+            <p style="margin-top: 0.5rem;">Ножин Е. К. Правда о Порт-Артуре : в 2 ч. / Е. К. Ножин. – Санкт-Петербург : Издание М. В. Попова, 1906–1907.</p>
+            <p style="margin-top: 0.5rem;">Зубов А. Ю. Восприятие Русско-японской войны 1904–1905 гг. офицерами русского флота // Общество: философия, история, культура. – 2023. – № 3. – С. 22–28.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Кузнецова Виктория - ИОФ-2531</p>
+    <p style="margin-top: 0.5rem;">Материалы по Русско-японской войне | Актуальные ссылки: тест + презентация</p>
+</footer>
+
+<script>
+    const questions = [
+        {
+            text: "Какое морское сражение стало решающим разгромом 2-й Тихоокеанской эскадры и предопределило поражение России?",
+            options: ["Бой у Чемульпо", "Цусимское сражение", "Оборона Порт-Артура", "Сражение в Жёлтом море"],
+            correct: 1
+        },
+        {
+            text: "Какой порт Россия стремилась получить как незамерзающую военно-морскую базу на Дальнем Востоке?",
+            options: ["Владивосток", "Дальний", "Порт-Артур", "Магадан"],
+            correct: 2
+        },
+        {
+            text: "Кто был главнокомандующим японским флотом в Цусимском сражении?",
+            options: ["Ноги Марэсукэ", "Ивао Ояма", "Хэйхатиро Того", "Император Мэйдзи"],
+            correct: 2
+        },
+        {
+            text: "Какое сухопутное сражение стало самым крупным в ходе войны (февраль-март 1905 г.) и закончилось отступлением русской армии?",
+            options: ["Сражение под Ляояном", "Мукденское сражение", "Бой на реке Ялу", "Сражение на реке Шахэ"],
+            correct: 1
+        },
+        {
+            text: "Благодаря кому России удалось избежать выплаты контрибуции при подписании Портсмутского мира?",
+            options: ["Николаю II", "С. Ю. Витте", "А. Н. Куропаткину", "З. П. Рожественскому"],
+            correct: 1
+        }
+    ];
+
+    let userSelections = new Array(questions.length).fill(null);
+
+    function renderTest() {
+        const wrapper = document.getElementById('questionsWrapper');
+        if (!wrapper) return;
+        wrapper.innerHTML = '';
+        questions.forEach((q, idx) => {
+            const qDiv = document.createElement('div');
+            qDiv.className = 'question-card';
+            qDiv.dataset.qidx = idx;
+
+            const qText = document.createElement('div');
+            qText.className = 'question-text';
+            qText.innerText = `${idx+1}. ${q.text}`;
+            qDiv.appendChild(qText);
+
+            const optsDiv = document.createElement('div');
+            optsDiv.className = 'options-list';
+
+            q.options.forEach((opt, optIdx) => {
+                const optionWrap = document.createElement('label');
+                optionWrap.className = 'option';
+                const radio = document.createElement('input');
+                radio.type = 'radio';
+                radio.name = `q${idx}`;
+                radio.value = optIdx;
+                if (userSelections[idx] === optIdx) radio.checked = true;
+                radio.addEventListener('change', (function(qIdx, oIdx) {
+                    return function() {
+                        if (this.checked) {
+                            userSelections[qIdx] = oIdx;
+                        }
+                    };
+                })(idx, optIdx));
+
+                const spanLabel = document.createElement('span');
+                spanLabel.innerText = opt;
+                optionWrap.appendChild(radio);
+                optionWrap.appendChild(spanLabel);
+                optsDiv.appendChild(optionWrap);
+            });
+            qDiv.appendChild(optsDiv);
+            wrapper.appendChild(qDiv);
+        });
+    }
+
+    function calculateScore() {
+        let correctCount = 0;
+        for (let i = 0; i < questions.length; i++) {
+            if (userSelections[i] !== null && userSelections[i] === questions[i].correct) {
+                correctCount++;
+            }
+        }
+        return { correctCount, total: questions.length };
+    }
+
+    function displayResults() {
+        const { correctCount, total } = calculateScore();
+        const percentage = Math.round((correctCount / total) * 100);
+        const resultDiv = document.getElementById('testResultArea');
+        let message = `<h4>📊 Результат: ${correctCount} из ${total} (${percentage}%)</h4>`;
+        message += `<p>${getResultComment(percentage)}</p>`;
+        message += `<div style="margin-top: 0.8rem;"><strong>🔍 Разбор:</strong><ul>`;
+        for (let i = 0; i < questions.length; i++) {
+            const isCorrect = (userSelections[i] !== null && userSelections[i] === questions[i].correct);
+            const userAnswerIndex = userSelections[i];
+            const userAnswerText = (userAnswerIndex !== null) ? questions[i].options[userAnswerIndex] : 'Не выбран';
+            const correctAnswerText = questions[i].options[questions[i].correct];
+            message += `<li><strong>Вопрос ${i+1}:</strong> ${isCorrect ? '✅ Верно' : '❌ Неверно'} (Ваш ответ: ${userAnswerText}, правильный: ${correctAnswerText})</li>`;
+        }
+        message += `</ul></div>`;
+        resultDiv.innerHTML = message;
+        resultDiv.style.display = 'block';
+        resultDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function getResultComment(percent) {
+        if (percent === 100) return "Отлично! Вы блестяще знаете ход войны.";
+        if (percent >= 80) return "Очень хороший результат, но можно углубиться в детали.";
+        if (percent >= 60) return "Неплохо, рекомендуем повторить ключевые события.";
+        return "Рекомендуем изучить разделы и воспользоваться дополнительными материалами (онлайн-тест и презентация).";
+    }
+
+    function resetTest() {
+        userSelections.fill(null);
+        renderTest();
+        const resultDiv = document.getElementById('testResultArea');
+        resultDiv.style.display = 'none';
+        resultDiv.innerHTML = '';
+    }
+
+    document.getElementById('submitTestBtn')?.addEventListener('click', () => {
+        let unanswered = [];
+        for (let i = 0; i < userSelections.length; i++) {
+            if (userSelections[i] === null) unanswered.push(i+1);
+        }
+        if (unanswered.length > 0) {
+            alert(`Вы не ответили на вопросы: ${unanswered.join(', ')}. Отметьте варианты, чтобы увидеть полный результат.`);
+        }
+        displayResults();
+    });
+
+    document.getElementById('resetTestBtn')?.addEventListener('click', resetTest);
+
+    renderTest();
+
+    document.querySelectorAll('.nav-link').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const hash = this.getAttribute('href');
+            if (hash && hash !== '#') {
+                e.preventDefault();
+                const target = document.querySelector(hash);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }
+        });
+    });
+</script>
+</body>
+</html>
